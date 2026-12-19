@@ -4,6 +4,20 @@ Production-grade **Star Schema Data Warehouse & Power BI Analytics** portfolio p
 
 > **LOPDP Ecuador Privacy Compliance:** Zero clinical diagnoses, prescriptions, or medical histories are stored. Only administrative, commercial, scheduling, and receivables data are modeled.
 
+![Executive Dashboard Preview](docs/assets/dashboard_preview.svg)
+
+## Verified Sample Output (`seed=42`, 5,435 Total Rows)
+
+| Channel | Leads | Attended | Conv. % | Ad Spend (USD) | Closed Revenue (USD) |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Instagram Ads (WhatsApp) | 1,101 | 325 | 29.5% | $5,406 | $56,740 |
+| Facebook Ads (WhatsApp) | 701 | 183 | 26.1% | $2,792 | $32,096 |
+| Google Search / Maps | 605 | 171 | 28.3% | $3,852 | $29,745 |
+| Referidos de Pacientes | 354 | 145 | 41.0% | $0 | $25,315 |
+| Instagram Orgánico | 439 | 133 | 30.3% | $0 | $24,251 |
+
+- **Speed-to-Lead SLA Impact:** **38.4%** attendance conversion when answered in `<= 60s` vs **17.9%** when `> 60s`.
+
 ## Architecture
 
 ```mermaid
@@ -18,7 +32,7 @@ flowchart LR
 ## Key Features
 - **`sql/01_postgres_star_schema.sql`**: Production PostgreSQL/Supabase DDL with `CHECK` constraints, indexes, generated balance columns, and Row Level Security (RLS).
 - **`sql/02_analytical_views.sql`**: 4 executive SQL views (`vw_embudo_comercial_canal`, `vw_noshow_horario_especialidad`, `vw_speed_to_lead_sla`, `vw_cartera_salud_antiguedad`).
-- **`src/build_warehouse.py`**: Deterministic Python stdlib ETL generating **5,200+ rows**, running foreign-key and balance integrity checks, and exporting Power BI-ready CSVs + JSON KPIs.
+- **`src/build_warehouse.py`**: Deterministic Python stdlib ETL generating **5,435 rows**, running foreign-key and balance integrity checks, and exporting Power BI-ready CSVs + JSON KPIs.
 - **`docs/powerbi_dax_measures.md`**: 12 ready-to-use DAX measures and a 2-page executive dashboard layout.
 
 ## Quickstart & Tests
