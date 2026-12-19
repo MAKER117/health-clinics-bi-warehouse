@@ -1,5 +1,7 @@
 # health-clinics-bi-warehouse
 
+[![CI](https://github.com/MAKER117/health-clinics-bi-warehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/MAKER117/health-clinics-bi-warehouse/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/License-MIT-0F6E56.svg)
+
 Production-grade **Star Schema Data Warehouse & Power BI Analytics** portfolio project for private healthcare clinics (dentistry, aesthetics, dermatology, optometry).
 
 > **LOPDP Ecuador Privacy Compliance:** Zero clinical diagnoses, prescriptions, or medical histories are stored. Only administrative, commercial, scheduling, and receivables data are modeled.
